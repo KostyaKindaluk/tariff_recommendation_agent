@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.vscode/
+
+data/consumption.csv
+data/agent_memory.csv
+data/users.csv
+data/data_generator_memory.csv
